@@ -315,6 +315,9 @@
 
                     if (["d64"].includes(ext))
                         return "vice_x64sc"
+
+                    if (["p8", "png"].includes(ext))
+                        return "pico8"
                     
                     if (["md", "sg", "smd", "gen"].includes(ext))
                         return "segaMD"
@@ -356,7 +359,8 @@
                             "Commodore VIC20": "vice_xvic",
                             "Commodore Plus/4": "vice_xplus4",
                             "Commodore PET": "vice_xpet",
-                            "Amiga": "puae"
+                            "Amiga": "puae",
+                            "PICO-8": "pico8"
                         }
                         
                         if (enableThreads) {
